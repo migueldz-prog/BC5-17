@@ -1,0 +1,7 @@
+BC5-17 - Cambiar texto de Label con boton
+
+Boton que modifica el texto de una etiqueta al pulsarse.
+
+Se crea un label y un boton con un setOnAction que lo que hara es label.setText() y cambiara el texto de la etiqueta cuando 
+se pulse el boton.
+Se ordenan las cosas con vbox en la scene creada con la ventana asignada.
